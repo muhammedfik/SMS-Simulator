@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع ارقام وهميه</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">📱 SMS Simulator</h1>
+            <nav class="nav">
+                <a href="#home" class="nav-link">الرئيسية</a>
+                <a href="#simulator" class="nav-link">المحاكي</a>
+                <a href="#about" class="nav-link">حول المشروع</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="simulator" class="simulator-section">
+            <div class="container">
+                <div class="simulator-container">
+                    <!-- واجهة اختيار الرقم -->
+                    <div class="number-selector">
+                        <h3>اختر رقم وهمي</h3>
+                        <div class="numbers-grid" id="numbersGrid">
+                            <!-- سيتم توليد الأرقام بواسطة JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- محاكي الهاتف -->
+                    <div class="phone-simulator">
+                        <div class="phone-header">
+                            <span class="phone-number" id="currentNumber">+966 50 XXX XXXX</span>
+                            <div class="signal-indicator">📶</div>
+                        </div>
+                        <div class="messages-container" id="messagesContainer">
+                            <!-- الرسائل تظهر هنا -->
+                        </div>
+                        <div class="input-area">
+                            <input type="text" id="messageInput" placeholder="اكتب رسالة ...">
+                            <button id="sendButton">إرسال</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- إخلاء مسؤولية -->
+        <section class="disclaimer">
+            <div class="container">
+                <div class="disclaimer-box">
+                    <h3>⚠️ إخلاء المسؤولية</h3>
+                    <p>هذا الموقع للاستخدام الاخلاقي اي استخدام غير اخلاقي نحن غير مسؤولين عنه</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/messageGenerator.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
